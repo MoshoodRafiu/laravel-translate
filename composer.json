@@ -1,0 +1,18 @@
+{
+    "name": "moshoodrafiu/laravel-translate",
+    "description": "Efficient management of locales in your laravel application",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Moshoodrafiu\\LaravelTranslate\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Rafiu Moshood",
+            "email": "meezyloaded@gmail.com"
+        }
+    ],
+    "require": {}
+}
